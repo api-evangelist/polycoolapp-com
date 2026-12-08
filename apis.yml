@@ -1,0 +1,29 @@
+aid: polycoolapp-com
+name: Polycool
+description: 'Polycool is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/polycoolapp-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-07'
+modified: '2026-12-07'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://polycoolapp.com
+- type: Documentation
+  url: https://polycoolapp.com/polymarket-mcp
+x-submission-notes: Polycool Polymarket API + MCP server (https://polycoolapp.com/mcp, docs /polymarket-mcp,
+  llms.txt). Kin approved listing 12-07.
+x-submission-probe: root 200, invented path 404 (discriminates), /mcp 200, /polymarket-mcp 200, /llms.txt
+  200 (12-07)
